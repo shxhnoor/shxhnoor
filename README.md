@@ -1,6 +1,6 @@
 ## hey! i'm shahnoor.
 
-cs @ queen's university
+CS @ queen's university
 
 interested in software that has a reason to exist. particularly in medtech, energy, and robotics
 
